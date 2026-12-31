@@ -1,5 +1,6 @@
 # Online Retail II - PostgreSQL Data Cleaning Pipeline
 
+Source of Online Retail II: https://archive.ics.uci.edu/dataset/502/online+retail+ii
 
 ## What the pipeline does:
 
